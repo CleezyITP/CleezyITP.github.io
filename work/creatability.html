@@ -122,7 +122,9 @@ section.block .wrap { padding-block: 64px 16px; }
 abbr[title] { text-decoration: none; cursor: inherit; }
 
 .figures { margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
-.figures div { background: var(--surface); padding: 14px 16px; box-shadow: 1px 0 0 var(--rule), 0 1px 0 var(--rule); }
+.figures div { background: var(--surface); padding: 14px 16px; box-shadow: -1px 0 0 var(--rule), 0 -1px 0 var(--rule); }
+.figures { container-type: inline-size; }
+@container (max-width: 449px) { .figures > div:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 .figures b { display: block; font-family: var(--font-display); font-size: 1.7rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent); line-height: 1.1; }
 .figures span { display: block; font-size: 0.88rem; color: var(--muted); margin-top: 4px; line-height: 1.4; }
 .figures b span { display: inline; font-size: inherit; color: inherit; margin-top: 0; line-height: inherit; }
@@ -226,6 +228,9 @@ footer { margin-top: 64px; }
 .facts dt { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.72rem; font-weight: 700; color: var(--accent); }
 .facts dd { margin: 4px 0 0; }
 .facts-sub { display: block; margin-top: 2px; color: var(--muted); }
+.facts-org { display: flex; align-items: center; }
+.facts-org dd { margin: 0; font-family: var(--font-display); font-size: 1.75rem; font-weight: 700; line-height: 1.15; color: var(--ink); }
+.facts-year { display: block; margin-top: 6px; font-family: var(--font-data); font-size: 1rem; font-weight: 500; color: var(--muted); }
 @media (min-width: 880px) { .facts { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); } }
 @media (max-width: 479px) { .facts { grid-template-columns: 1fr; } }
 .case-body { max-width: 72ch; }
@@ -266,11 +271,11 @@ body { margin: 0; }
   <div class="wrap">
     <div class="case-head">
       <a class="back" href="../index.html#work"><span aria-hidden="true">←&nbsp;</span>All work</a>
-      <p class="kicker">05 · Google Creative Lab, with NYU Ability Project · 2018–2019</p>
+      <p class="kicker">05 · Google Creative Lab · 2019</p>
       <h1>Creative tools for people of all abilities</h1>
       <p class="deck">I led user research with 25 people with disabilities for a set of accessible creative tools that won the 2019 Cannes Lions Design Grand Prix.</p>
       <dl class="facts">
-        <div><dt>Org<span aria-hidden="true"> · </span><span class="sr"> and </span>Year</dt><dd>Google Creative Lab, with NYU Ability Project, 2018–2019</dd></div>
+        <div class="facts-org"><dt><span class="sr">Org and year</span></dt><dd>Google Creative Lab<span class="facts-year">2019</span></dd></div>
         <div><dt>Role<span aria-hidden="true"> · </span><span class="sr"> and </span>Team</dt><dd>Lead researcher, accessibility specialist and creative technologist<span class="facts-sub">Team of 5</span></dd></div>
         <div><dt>Methods</dt><dd>User research with 25 participants with disabilities, multimodal prototype testing</dd></div>
       </dl>
@@ -289,7 +294,7 @@ body { margin: 0; }
     </div>
     <div class="case-body">
       <div class="q-lead"><p>How do gesture, sight and sound work as inputs for making art and music, for people with diverse physical, sensory and cognitive abilities?</p></div>
-      <section aria-labelledby="h-context"><h2 id="h-context">Context</h2><p>Creatability is an open-source set of experiments that use machine learning to make creative tools more accessible, built by Google Creative Lab with NYU's Ability Project.</p></section>
+      <section aria-labelledby="h-context"><h2 id="h-context">Context</h2><p>Creatability is an open-source set of experiments that use machine learning to make creative tools more accessible, built by Google Creative Lab.</p></section>
       <section aria-labelledby="h-approach"><h2 id="h-approach">Approach</h2><p>I led user research with 25 people with a mix of disabilities: people with cerebral palsy, people with fine and gross motor disabilities, members of the Deaf community, people who are blind, and neurodivergent teens. We tested new interaction modes as they were built, working across research, design and engineering on a team of five.</p><h3>Example: Sound Canvas</h3><p>With Josh Miele of the Smith-Kettlewell Eye Research Institute, I co-designed Sound Canvas, an experiment that lets people draw through sight, sound and gesture. Blind and visually impaired design and usability experts were involved at every stage. Key design decisions:</p><ul><li>Several ways to draw: a mouse or trackpad, the arrow keys, or a point on the body such as the nose, so people with a range of abilities can take part</li><li>Keyboard commands for every important control, including a Go-To command that jumps straight to a position on the canvas</li><li>Sound that maps the canvas: stereo panning for horizontal position, pitch for vertical position, and a Where Am I command that announces the cursor position</li><li>Two ways to explore by ear: moving across plays a whole column at once for an overall sense of the drawing, and moving up or down plays single points for exact placement</li></ul><p>Read more in <a href="https://medium.com/@ckv214/drawing-with-sound-4d807a03d8e2">Drawing With Sound</a>, the article Josh Miele and I wrote about the design.</p></section>
       <section aria-labelledby="h-changed"><h2 id="h-changed">What changed</h2><p>Research findings guided the design of the tools. The project went on to win the 2019 Cannes Lions Design Grand Prix.</p>
           

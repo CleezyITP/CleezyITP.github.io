@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Making selections inside a chat · Claire Ferrari, PhD</title>
-<meta name="description" content="A 193-person test showed vertical lists were 10 seconds faster than carousels, and set the standard for choosing a line in Verizon's AI chat.">
+<meta name="description" content="Unmoderated usability testing (n=193) showed vertical lists were 10 seconds faster than carousels, and preferred, setting the standard for choosing a line in Verizon's AI chat.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap">
@@ -122,7 +122,9 @@ section.block .wrap { padding-block: 64px 16px; }
 abbr[title] { text-decoration: none; cursor: inherit; }
 
 .figures { margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0; background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
-.figures div { background: var(--surface); padding: 14px 16px; box-shadow: 1px 0 0 var(--rule), 0 1px 0 var(--rule); }
+.figures div { background: var(--surface); padding: 14px 16px; box-shadow: -1px 0 0 var(--rule), 0 -1px 0 var(--rule); }
+.figures { container-type: inline-size; }
+@container (max-width: 449px) { .figures > div:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 .figures b { display: block; font-family: var(--font-display); font-size: 1.7rem; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent); line-height: 1.1; }
 .figures span { display: block; font-size: 0.88rem; color: var(--muted); margin-top: 4px; line-height: 1.4; }
 .figures b span { display: inline; font-size: inherit; color: inherit; margin-top: 0; line-height: inherit; }
@@ -226,6 +228,9 @@ footer { margin-top: 64px; }
 .facts dt { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.72rem; font-weight: 700; color: var(--accent); }
 .facts dd { margin: 4px 0 0; }
 .facts-sub { display: block; margin-top: 2px; color: var(--muted); }
+.facts-org { display: flex; align-items: center; }
+.facts-org dd { margin: 0; font-family: var(--font-display); font-size: 1.75rem; font-weight: 700; line-height: 1.15; color: var(--ink); }
+.facts-year { display: block; margin-top: 6px; font-family: var(--font-data); font-size: 1rem; font-weight: 500; color: var(--muted); }
 @media (min-width: 880px) { .facts { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); } }
 @media (max-width: 479px) { .facts { grid-template-columns: 1fr; } }
 .case-body { max-width: 72ch; }
@@ -268,9 +273,9 @@ body { margin: 0; }
       <a class="back" href="../index.html#work"><span aria-hidden="true">←&nbsp;</span>All work</a>
       <p class="kicker">02 · Verizon · 2026</p>
       <h1>Making selections inside a chat</h1>
-      <p class="deck">A 193-person test showed vertical lists were 10 seconds faster than carousels, and set the standard for choosing a line in Verizon's AI chat.</p>
+      <p class="deck">Unmoderated usability testing (n=193) showed vertical lists were 10 seconds faster than carousels, and preferred, setting the standard for choosing a line in Verizon's AI chat.</p>
       <dl class="facts">
-        <div><dt>Org<span aria-hidden="true"> · </span><span class="sr"> and </span>Year</dt><dd>Verizon, 2026</dd></div>
+        <div class="facts-org"><dt><span class="sr">Org and year</span></dt><dd>Verizon<span class="facts-year">2026</span></dd></div>
         <div><dt>Role<span aria-hidden="true"> · </span><span class="sr"> and </span>Team</dt><dd>Lead managing two junior researchers</dd></div>
         <div><dt>Methods</dt><dd>Unmoderated interaction testing, n=193</dd></div>
         <div><dt>Partners</dt><dd>Conversational design</dd></div>
@@ -285,7 +290,7 @@ body { margin: 0; }
       <section aria-labelledby="h-approach"><h2 id="h-approach">Approach</h2><p>I led the research design and delivery over multiple rounds, managing two researchers: one focused on accessibility and one on mixed methods. We ran unmoderated interaction tests with 193 participants, comparing vertical layouts with carousels, different selection controls, and levels of information density up to Level 4: name, number, device image, plan details and pricing.</p></section>
       <section aria-labelledby="h-changed"><h2 id="h-changed">What changed</h2><p>Vertical layouts beat carousels on speed, and the most detailed rows gave people the most confidence. The conversational design team built the findings into its design system: vertical layouts on mobile across plan management flows, and a baseline rule requiring a device image for every troubleshooting line selection.</p><p>People preferred confirming a selection because it prevented mistakes, and the pattern with radio buttons and a confirm step scored 58% confidence and 41% ease of use.</p>
           <div class="figures" role="list">
-            <div role="listitem"><b>193</b><span>participants</span></div>
+            <div role="listitem"><b>1st</b><span>organizational standard set for conversational design components</span></div>
             <div role="listitem"><b>10 sec</b><span>faster median task time, vertical vs. carousel</span></div>
             <div role="listitem"><b>70%</b><span>confidence at the highest detail level</span></div>
           </div>
